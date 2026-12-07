@@ -10,6 +10,26 @@ All notable user-visible and operator-visible changes are recorded here. This fi
 
 ### Changed
 
+- None.
+
+### Fixed
+
+- None.
+
+### Removed or deprecated
+
+- None.
+
+## 1.0.0-rc.7 - 2026-12-07
+
+Seventh candidate: Go toolchain go1.26.11 only. Tag only on a green CI SHA via the Release `tag-gate`. Notes: [docs/releases/v1.0.0-rc.7.md](https://github.com/hilather/go-lab-maildev/blob/main/docs/releases/v1.0.0-rc.7.md). Residuals: [docs/known-limitations.md](https://github.com/hilather/go-lab-maildev/blob/main/docs/known-limitations.md). Receive-only; no Compose.
+
+### Added
+
+- None.
+
+### Changed
+
 - Go toolchain 1.26.10 → 1.26.11 (`go.mod` `toolchain`, CI `GO_VERSION` in `.github/workflows/ci.yml` and `.github/workflows/release.yml`, Dockerfile `golang:1.26.11-alpine`, `docs/11-deployment.md`); go1.26.11 includes security fixes to cgo, the go command, the compiler, the linker and net/http.
 
 ### Fixed
